@@ -87,7 +87,6 @@
   (let ((next-time (+ (var-get current-timestamp) u1)))
     (var-set current-timestamp next-time)
     next-time))
-
 ;; Utility function to increment sequence
 (define-private (get-next-sequence)
   (let ((next-seq (+ (var-get sequence-number) u1)))
