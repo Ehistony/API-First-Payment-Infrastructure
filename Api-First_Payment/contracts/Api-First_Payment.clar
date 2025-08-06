@@ -169,7 +169,6 @@
       expires-at: expires-time,
       sequence: seq
     })))
-
 ;; Process payment endpoint
 (define-public (process-payment
   (payment-id uint)
