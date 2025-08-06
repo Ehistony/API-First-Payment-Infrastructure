@@ -224,7 +224,6 @@
         }))
     
     (ok { payment-id: payment-id, status: payment-completed, processed-at: (get-next-timestamp) })))
-
 ;; Merchant withdrawal endpoint
 (define-public (withdraw-funds (amount uint))
   (let (
