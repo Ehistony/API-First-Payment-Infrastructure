@@ -118,7 +118,6 @@
       { merchant: merchant }
       { balance: u0, total-received: u0, payment-count: u0 })
     (ok { merchant: merchant, registered-at: registration-time, sequence: seq })))
-
 ;; Create payment endpoint
 (define-public (create-payment
   (customer principal)
