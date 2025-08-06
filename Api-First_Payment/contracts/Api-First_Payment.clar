@@ -282,7 +282,6 @@
         processed-by: merchant,
         sequence: seq
       })
-    
     ;; Update payment status if full refund
     (if (is-eq refund-amount (get amount payment-data))
         (map-set payments
