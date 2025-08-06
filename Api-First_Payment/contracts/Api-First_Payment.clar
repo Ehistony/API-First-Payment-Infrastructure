@@ -94,7 +94,6 @@
     next-seq))
 
 ;; Public functions for API endpoints
-
 ;; Merchant registration endpoint
 (define-public (register-merchant 
   (api-key-hash (buff 32))
